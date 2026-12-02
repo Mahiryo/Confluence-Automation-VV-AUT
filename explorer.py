@@ -8,13 +8,16 @@ import comum as c
 from bs4 import BeautifulSoup
 
 RAIZES = [
-    "/spaces/ADS/pages/697920163/"
+    "/spaces/DIOSS/pages/88363085/"
 ]
+# RAIZES = [
+#     "/spaces/ADS/pages/697920163/"
+# ]
 # RAIZES = [
 #     "/spaces/CCENTER/pages/700687547/",
 #     "/spaces/CCENTER/pages/734852336/"
 # ]
-MAX_PROFUNDIDADE = 7
+MAX_PROFUNDIDADE = 10
 PAUSA_ENTRE_RAIZES = 15.0
 URL_ARVORE = "/plugins/pagetree/naturalchildren.action"
 

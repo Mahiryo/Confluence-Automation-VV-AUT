@@ -6,10 +6,12 @@ from zoneinfo import ZoneInfo
 import comum as c
 import requests    
 
-CICLO_HORAS = 6
-LOTE = 50
+CICLO_HORAS = 2
+LOTE = 25
+
 ESPERA_SEM_PAGINAS = 600
 MAX_TENTATIVAS_ALERTA = 5
+
 FUSO = ZoneInfo("America/Sao_Paulo")
 NUNCA = datetime.min.replace(tzinfo=timezone.utc)
 
@@ -34,8 +36,7 @@ def cartao(doc):
             "body": [
                 {"type": "TextBlock", "text": "Confluence Automation", "size": "Small", "isSubtle": True},
                 {"type": "TextBlock", "text": "Modificação detectada", "size": "Large", "weight": "Bolder"},
-                {"type": "TextBlock", "text": "Uma página monitorada do Confluence possui uma nova versão.",
-                 "wrap": True},
+                {"type": "TextBlock", "text": "Uma página monitorada do Confluence possui uma nova versão.", "wrap": True},
                 {"type": "FactSet", "facts": [{"title": titulo, "value": valor} for titulo, valor in fatos.items()]},
             ],
             "actions": [{"type": "Action.OpenUrl", "title": "Acessar página no Confluence", "url": doc["url"]}],
