@@ -1,3 +1,7 @@
-requests>=2.31,<3
-truststore>=0.9
-python-dotenv>=1.0,<2.0
+requests
+truststore
+python-dotenv
+beautifulsoup4
+dateparser
+pymongo
+tzdata
